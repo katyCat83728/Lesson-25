@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p>This button greets you based on your time!</p>
+    <button onclick="Despacito()">Try it</button>
+    <p id="time"></p>
+    <p id="greet"></p>
+
+    <script>
+        function Despacito(){
+        var time = new Date().getHours()
+        var greeting
+        if(time <= 10)
+        { greeting = "Good morning"}
+
+        else if(time <= 20)
+        {greeting = "Good day"}
+
+        else
+        {greeting = "Good evening"}
+
+        document.getElementById("time").innerHTML = "The current time is " + time 
+        document.getElementById("greet").innerHTML = greeting
+        }
+    </script>
+</body>
+</html>
